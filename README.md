@@ -2,9 +2,17 @@
 
 [Report](M3_Report.pdf) · [Webots video](M3_Webots.mp4) · [Circuit](diagrams/wiring.pdf) · [Flowchart](diagrams/flow.pdf) · [Parts photographs](evidence/parts) · [Sources and AI use](docs/SOURCES.md)
 
+[Firmware](firmware/SoundHunting/SoundHunting.ino) · [Decision logic](firmware/SoundHunting/control.h) · [Cycle log](evidence/simulation/m3_trace.csv) · [Webots controller](webots/controllers/sound_hunter/sound_hunter.py)
+
 The ESP32 controller compares left, front and right sound levels and commands two wheels. A separate range measurement can stop motion. The photos show loose parts. The results below come from Webots with synthetic acoustic inputs.
 
 Six matched starts produced 2/6 baseline and 6/6 tuned successes. [Trial table](evidence/simulation/m3_trials.csv) · [Chart](evidence/simulation/webots_m3_results.png)
+
+## What improved
+
+Four baseline trials timed out. The tuned controller turned less often, with 187 of 941 decisions spent turning compared with 707 of 1,355 before tuning. [Compare all 12 runs](evidence/simulation/steering_comparison.csv). The physical target of 8/10 successful approaches remains untested.
+
+![Webots success rates and elapsed times](evidence/simulation/webots_m3_results.png)
 
 ## Reproduce the simulation
 
@@ -14,6 +22,7 @@ Run from the project root with Python and g++ on PATH.
 
 ```sh
 python tools/audit_webots.py
+python tools/compare_steering.py
 g++ -std=c++17 tests/test_control.cpp -o test_control.exe
 ./test_control.exe
 python tests/check_parity.py
