@@ -1,0 +1,18 @@
+digraph G {
+ graph [rankdir=LR,bgcolor=white,pad=.25,nodesep=.4,ranksep=.75,label="Sound Hunting Robot | ESP32 DevKit V1 (WROOM-32) wiring",labelloc=t,fontsize=20,fontname="DejaVu Sans"];
+ node [shape=box,style="rounded,filled",fillcolor="#edf5f7",color="#237582",fontname="DejaVu Sans",fontsize=11,margin=.15];
+ edge [fontname="DejaVu Sans",fontsize=10,color="#334155"];
+ ml [label="MIC L | MAX4466\nVCC 3.3 V · GND · OUT"]; mf [label="MIC F | MAX4466\nVCC 3.3 V · GND · OUT"]; mr [label="MIC R | MAX4466\nVCC 3.3 V · GND · OUT"];
+ esp [label="ESP32\nADC1 GPIO34 / 32 / 35\nGPIO23 TRIG · GPIO22 ECHO\nGPIO13 START/STOP\nGPIO25,26,27 · GPIO33,16,17",fillcolor="#cfebed"];
+ us [label="HC-SR04\nVCC regulated 5 V\nGND common"]; div [label="ECHO divider\n1kΩ series to GPIO22\n2kΩ GPIO22 to GND"];
+ btn [label="Momentary button\nGPIO13 to common GND"]; drv [label="L298N module\nENA 25 · IN1 26 · IN2 27\nENB 33 · IN3 16 · IN4 17\nOUT1/2 → L; OUT3/4 → R\nEN jumpers removed\n10kΩ ENA, ENB to GND",fillcolor="#f9e3cc"];
+ motor [label="2 geared DC motors\nMatch voltage/current to supply"];
+ bat [label="Motor-rated battery\nfuse + physical switch"];
+ buck [label="Regulated 5 V supply\nHC-SR04 and L298N logic\nCheck 5V regulator jumper"];
+ usb [label="USB 5 V to ESP32\nDo not backfeed USB"];
+ gnd [label="COMMON GROUND\nESP32, microphone modules,\nHC-SR04, L298N, supplies",fillcolor="#e2e8f0"];
+ ml -> esp [label="OUT → 34"]; mf -> esp [label="OUT → 32"]; mr -> esp [label="OUT → 35"];
+ esp -> ml [label="3.3V",color="#c2410c",constraint=false];esp -> mf [label="3.3V",color="#c2410c",constraint=false];esp -> mr [label="3.3V",color="#c2410c",constraint=false];
+ esp -> us [label="GPIO23"]; us -> div [label="ECHO 5V"];div -> esp [label="≤3.33V"];
+ btn -> esp [label="GPIO13"];esp -> drv [label="6 logic signals"];drv -> motor;bat -> drv [label="VS"];buck -> us; buck -> drv [label="5V logic"];usb -> esp;gnd -> esp [dir=none,style=dashed];gnd -> drv [dir=none,style=dashed];gnd -> us [dir=none,style=dashed];
+}

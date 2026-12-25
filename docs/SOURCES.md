@@ -1,0 +1,11 @@
+# Sources and tools
+- DA480 Course Project, pp. 1-4. Physical robot requirements and milestone criteria.
+- Group 6, Campus Delivery, M1 report and Webots prototype. Prior scope and team roster.
+- Group 6 hardware photographs, 25 December 2026. Two views per component group.
+- Yarmouk University IT study plan: https://it.yu.edu.jo/images/CIS/ITCS-DA-Study_Plan_2023.pdf (course identity; not milestone rules).
+- Analog Devices MAX4466 datasheet: https://www.analog.com/en/products/max4466.html
+- STMicroelectronics L298 datasheet: https://www.st.com/resource/en/datasheet/cd00000240.pdf
+- Espressif Arduino ESP32 ADC / LEDC documentation: https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html and https://docs.espressif.com/projects/arduino-esp32/en/latest/api/ledc.html
+- Cyberbotics Webots: https://cyberbotics.com/doc/guide/index
+- Webots native Supervisor recording and external controller docs: https://cyberbotics.com/doc/reference/supervisor and https://cyberbotics.com/doc/guide/running-extern-robot-controllers (checked on 25 Dec 2026).
+- ChatGPT assisted with the firmware, simulation, diagrams, documentation and tests. OpenAI Codex reviewed the project, organized the evidence, reran checks and Webots, and prepared the reports.

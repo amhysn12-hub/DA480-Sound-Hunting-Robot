@@ -1,0 +1,62 @@
+{
+  "type": "simulation",
+  "completed_runs": 26,
+  "groups": [
+    {
+      "profile": "baseline",
+      "scenario": "fault",
+      "attempts": 1,
+      "passes": 1,
+      "pass_rate_pct": 100.0
+    },
+    {
+      "profile": "baseline",
+      "scenario": "noise",
+      "attempts": 1,
+      "passes": 0,
+      "pass_rate_pct": 0.0
+    },
+    {
+      "profile": "baseline",
+      "scenario": "obstacle",
+      "attempts": 1,
+      "passes": 1,
+      "pass_rate_pct": 100.0
+    },
+    {
+      "profile": "baseline",
+      "scenario": "tracking",
+      "attempts": 10,
+      "passes": 5,
+      "pass_rate_pct": 50.0
+    },
+    {
+      "profile": "tuned",
+      "scenario": "fault",
+      "attempts": 1,
+      "passes": 1,
+      "pass_rate_pct": 100.0
+    },
+    {
+      "profile": "tuned",
+      "scenario": "noise",
+      "attempts": 1,
+      "passes": 1,
+      "pass_rate_pct": 100.0
+    },
+    {
+      "profile": "tuned",
+      "scenario": "obstacle",
+      "attempts": 1,
+      "passes": 1,
+      "pass_rate_pct": 100.0
+    },
+    {
+      "profile": "tuned",
+      "scenario": "tracking",
+      "attempts": 10,
+      "passes": 10,
+      "pass_rate_pct": 100.0
+    }
+  ]
+}

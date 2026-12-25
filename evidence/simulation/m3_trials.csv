@@ -1,0 +1,13 @@
+trial,profile,start_y_m,start_yaw_rad,seed,elapsed_s,final_center_m,state,virtual_success
+baseline-01,baseline,0,0,42,53.536,0.418,BLOCKED,1
+baseline-02,baseline,0.35,0.25,43,60.192,0.625,TIMEOUT,0
+baseline-03,baseline,-0.35,-0.25,44,60.192,0.636,TIMEOUT,0
+baseline-04,baseline,0.2,-0.3,45,52.768,0.418,BLOCKED,1
+baseline-05,baseline,-0.2,0.3,46,60.192,0.431,TIMEOUT,0
+baseline-06,baseline,0,0.45,47,60.192,0.458,TIMEOUT,0
+tuned-01,tuned,0,0,42,35.872,0.414,BLOCKED,1
+tuned-02,tuned,0.35,0.25,43,45.344,0.412,BLOCKED,1
+tuned-03,tuned,-0.35,-0.25,44,40.224,0.413,BLOCKED,1
+tuned-04,tuned,0.2,-0.3,45,39.712,0.417,BLOCKED,1
+tuned-05,tuned,-0.2,0.3,46,40.48,0.406,BLOCKED,1
+tuned-06,tuned,0,0.45,47,39.456,0.404,BLOCKED,1

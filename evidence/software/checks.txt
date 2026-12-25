@@ -1,0 +1,5 @@
+M3 | Windows | 25 Dec 2026
+13 host controller assertions passed.
+5040 synthetic C++ and Python decisions matched.
+Webots R2025a local rerun matched the supplied trial and trace CSV files line for line.
+ESP32 build size is from the supplied compile log. No physical test results.

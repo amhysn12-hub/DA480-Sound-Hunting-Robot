@@ -1,0 +1,13 @@
+mode,trial,profile,elapsed_s,final_center_m,terminal_range_cm,state,virtual_success,logged_cycles
+m3,baseline-01,baseline,53.536,0.418,24.936,BLOCKED,1,209
+m3,baseline-02,baseline,60.192,0.625,47.109,TIMEOUT,0,235
+m3,baseline-03,baseline,60.192,0.636,46.234,TIMEOUT,0,235
+m3,baseline-04,baseline,52.768,0.418,24.665,BLOCKED,1,206
+m3,baseline-05,baseline,60.192,0.431,26.667,TIMEOUT,0,235
+m3,baseline-06,baseline,60.192,0.458,29.375,TIMEOUT,0,235
+m3,tuned-01,tuned,35.872,0.414,24.967,BLOCKED,1,140
+m3,tuned-02,tuned,45.344,0.412,24.49,BLOCKED,1,177
+m3,tuned-03,tuned,40.224,0.413,24.35,BLOCKED,1,157
+m3,tuned-04,tuned,39.712,0.417,24.878,BLOCKED,1,155
+m3,tuned-05,tuned,40.48,0.406,23.782,BLOCKED,1,158
+m3,tuned-06,tuned,39.456,0.404,23.876,BLOCKED,1,154
